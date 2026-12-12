@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: nginx
 spec: 
-  type: {{ .Value.service.type }}
+  type: {{ .Values.service.type }}
   selector:
     project: roboshop
     environment: dev
