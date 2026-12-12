@@ -1,3 +1,6 @@
 deployment:
   replicas: 5
   imageVersion: alpine3.24-slim #nginx:latest
+
+service: 
+  type: LoadBalancer
