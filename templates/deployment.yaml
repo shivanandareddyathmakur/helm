@@ -7,7 +7,7 @@ metadata:
     purpose: headles-demo
     project: roboshop
 spec: 
-  replicas: {{ Values.deployment.replicas }}
+  replicas: {{ .Values.deployment.replicas }}
   #these labels are used to select pods
   selector:
     matchLabels:
@@ -22,4 +22,4 @@ spec:
     spec:
       containers: 
       - name: nginx
-        image: {{ Values.deployment.imageversion }} #nginx:alpine-perl  #deployment can handle the changes in image and automatically creates new pods and delete old pods
+        image: {{ .Values.deployment.imageversion }} #nginx:alpine-perl  #deployment can handle the changes in image and automatically creates new pods and delete old pods
