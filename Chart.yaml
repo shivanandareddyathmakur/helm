@@ -1,5 +1,5 @@
 apiVersion: v2 #The chart API version (required) - helm version
 name: nginx #The name of the chart (required)-chart name
-version: 1.0.1 #The version of the chart (required)-chart version
+version: 1.0.2 #The version of the chart (required)-chart version
 description: nginx helm chart
-appVersion: mainline-alpine-slim #this is app version
+appVersion: alpine3.24-slim#this is app version
