@@ -1,3 +1,3 @@
 deployment:
   replicas: 5
-  imageVersion: nginx:latest
+  imageVersion: mainline-alpine-slim #nginx:latest
